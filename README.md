@@ -117,5 +117,5 @@ See [`ANALYSIS.md`](ANALYSIS.md) for the full review record.
 
 ## Authors
 
-- Leen Alluwayhiq : @Leen20-LA
-- 
+- Team 1: [Leen20-LA](https://github.com/Leen20-LA)
+- Team 2: [Hassan-cyberlab](https://github.com/Hassan-cyberlab) 
